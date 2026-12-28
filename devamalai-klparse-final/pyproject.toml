@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devamalai-klparse"
+version = "1.0.0"
+description = "Python parser and CLI for KL-3 tea leaf export files"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["klparse"]
